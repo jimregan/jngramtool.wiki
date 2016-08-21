@@ -1,0 +1,1 @@
+The BundleCorpusReader tool generates lexical bundles (in this understanding, n-grams that do not cross punctuation, aside from word-internal punctuation) from a corpus, and a text file that describes the contents of that corpus. 
